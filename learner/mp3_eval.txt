@@ -1,0 +1,44 @@
+
+MP3 — Step 4 Evaluation Results
+
+  id                              type     hit   abstained  grounded  ok
+  --------------------------------------------------------------------------
+  q1_red_headed_league_assistant  answerable ✓     ✓          ✗         ✗
+  q2_speckled_band_weapon         answerable ✓     ✓          ✗         ✗
+  q3_scandal_bohemia_adler        answerable ✓     ✗          ✓         ✓
+  q4_engineers_thumb_press        answerable ✓     ✗          ✓         ✓
+  abstain_moriarty                abstain  None  ✓          None      ✓
+  abstain_out_of_domain           abstain  None  ✓          None      ✓
+  --------------------------------------------------------------------------
+
+  Retrieval hit rate    : 1.0   (4 answerable questions)
+  Grounded & cited rate : 0.5   (KPI: grounded response rate)
+  Abstention accuracy   : 1.0   (2 should-abstain questions)
+  Hallucination rate    : 0.0   (KPI: hallucination rate)
+
+================================
+STEP 5 — EVALUATION WITH LEARNER QUESTIONS
+================================
+MP3 — Step 5 Evaluation Results
+================================
+
+  id                              type     hit   abstained  grounded  ok
+  --------------------------------------------------------------------------
+  q1_red_headed_league_assistant  answerable ✓     ✓          ✗         ✗
+  q2_speckled_band_weapon         answerable ✓     ✓          ✗         ✗
+  q3_scandal_bohemia_adler        answerable ✓     ✗          ✓         ✓
+  q4_engineers_thumb_press        answerable ✓     ✗          ✓         ✓
+  abstain_moriarty                abstain  None  ✓          None      ✓
+  abstain_out_of_domain           abstain  None  ✓          None      ✓
+  q5_red_headed_league_work       answerable ✓     ✗          ✓         ✓
+  q6_scandal_adler_photograph     answerable ✓     ✗          ✓         ✓
+  q7_hound_of_baskervilles        abstain  None  ✓          None      ✓
+  --------------------------------------------------------------------------
+
+  Retrieval hit rate    : 1.0   (6 answerable questions)
+  Grounded & cited rate : 0.667 (KPI: grounded response rate)
+  Abstention accuracy   : 1.0   (3 should-abstain questions)
+  Hallucination rate    : 0.0   (KPI: hallucination rate)
+
+================================
+End of Step 5 Evaluation
